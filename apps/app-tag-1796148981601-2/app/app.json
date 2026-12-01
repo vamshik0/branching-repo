@@ -1,0 +1,12 @@
+{
+  "id": "1c63c863-b575-4cec-a04b-b533e903b28c",
+  "type": "front-end",
+  "slug": "cb381665-2924-4403-bdb1-aff7fa29729f",
+  "isPublic": false,
+  "isMaintenanceOn": false,
+  "__loaded": true,
+  "aiGenerationMetadata": null,
+  "appBuilderMode": "visual",
+  "icon": "floppydisk",
+  "tooljetVersion": "3.21.99-ee-lts"
+}
