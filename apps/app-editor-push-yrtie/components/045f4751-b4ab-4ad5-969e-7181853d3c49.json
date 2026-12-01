@@ -1,8 +1,8 @@
 {
-  "id": "bbdda2c7-51e2-4014-82c9-cc34a05d3686",
+  "id": "045f4751-b4ab-4ad5-969e-7181853d3c49",
   "name": "query_status",
   "type": "Text",
-  "pageId": "f3358bef-d494-4444-a546-c0ef596bb7ed",
+  "pageId": "0c6f58f5-e608-4bb9-827c-fb8a67c9f496",
   "parent": null,
   "properties": {
     "textFormat": {
@@ -12,7 +12,7 @@
       "value": "{{false}}"
     },
     "text": {
-      "value": "{{queries.f75cc667-3f87-4709-be4c-1cf070bfce6b.data.length > 0 ? \"Query completed\": \"Failed\"}}"
+      "value": "{{queries.84f475e0-d7a6-42c2-8f0e-c80c72d603ae.data.length > 0 ? \"Query completed\": \"Failed\"}}"
     },
     "loadingState": {
       "value": "{{false}}"
@@ -110,7 +110,7 @@
       "height": 40,
       "widthPx": null,
       "fillWidth": null,
-      "componentId": "bbdda2c7-51e2-4014-82c9-cc34a05d3686",
+      "componentId": "045f4751-b4ab-4ad5-969e-7181853d3c49",
       "dimensionUnit": "count"
     },
     {
@@ -122,7 +122,7 @@
       "height": 40,
       "widthPx": null,
       "fillWidth": null,
-      "componentId": "bbdda2c7-51e2-4014-82c9-cc34a05d3686",
+      "componentId": "045f4751-b4ab-4ad5-969e-7181853d3c49",
       "dimensionUnit": "count"
     }
   ]
