@@ -1,0 +1,12 @@
+{
+  "id": "02d239b2-b2aa-43f4-9e48-393600ccc91a",
+  "type": "front-end",
+  "slug": "f68e5647-9a13-4715-913c-d6aa0e44f9c6",
+  "isPublic": false,
+  "isMaintenanceOn": false,
+  "__loaded": true,
+  "aiGenerationMetadata": null,
+  "appBuilderMode": "visual",
+  "icon": "share",
+  "tooljetVersion": "3.21.99-ee-lts"
+}
