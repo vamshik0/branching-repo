@@ -28,6 +28,7 @@
   "publishedAt": null,
   "releasedAt": null,
   "isStub": false,
-  "moduleReferenceId": "e7aa3c8e-45ef-44f8-ab2a-64da04e69910",
-  "sourceTag": null
+  "sourceTag": null,
+  "workflowEnabled": false,
+  "isSynced": true
 }

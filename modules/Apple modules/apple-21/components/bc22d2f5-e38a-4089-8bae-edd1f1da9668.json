@@ -22,6 +22,9 @@
     },
     "collapseWhenHidden": {
       "value": "{{false}}"
+    },
+    "tooltipFormat": {
+      "value": "plainText"
     }
   },
   "general": {},
@@ -96,6 +99,10 @@
       "left": 4,
       "width": 10,
       "height": 40,
+      "widthPx": null,
+      "fillWidth": null,
+      "grow": null,
+      "minWidthPx": null,
       "componentId": "bc22d2f5-e38a-4089-8bae-edd1f1da9668",
       "dimensionUnit": "count"
     },
@@ -106,6 +113,10 @@
       "left": 4,
       "width": 10,
       "height": 40,
+      "widthPx": null,
+      "fillWidth": null,
+      "grow": null,
+      "minWidthPx": null,
       "componentId": "bc22d2f5-e38a-4089-8bae-edd1f1da9668",
       "dimensionUnit": "count"
     }
