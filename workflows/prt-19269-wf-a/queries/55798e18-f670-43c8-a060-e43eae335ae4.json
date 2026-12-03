@@ -1,0 +1,21 @@
+{
+  "id": "55798e18-f670-43c8-a060-e43eae335ae4",
+  "name": "restapi6",
+  "options": {
+    "method": "get",
+    "url": "",
+    "url_params": [],
+    "headers": [],
+    "cookies": [],
+    "body": [],
+    "json_body": null,
+    "body_toggle": false,
+    "retry_network_errors": null,
+    "transformationLanguage": "javascript",
+    "enableTransformation": false
+  },
+  "dataSourceId": "ae97660a-f86a-4307-93b1-2286f1e0ab96",
+  "appVersionId": "0c6d2a5e-3938-4719-81e1-ee77f9ff3957",
+  "kind": "restapi",
+  "dataSourceType": "static"
+}
