@@ -1,0 +1,30 @@
+{
+  "id": "3b4a6d63-6f22-4d4a-8ab8-57b0e6614e89",
+  "name": "rest4",
+  "options": {
+    "method": "get",
+    "url": "http://127.0.0.1:9911/?ms=8000",
+    "url_params": [
+      [
+        "",
+        ""
+      ]
+    ],
+    "headers": [
+      [
+        "",
+        ""
+      ]
+    ],
+    "body": [
+      [
+        "",
+        ""
+      ]
+    ]
+  },
+  "dataSourceId": "ae97660a-f86a-4307-93b1-2286f1e0ab96",
+  "appVersionId": "0c6d2a5e-3938-4719-81e1-ee77f9ff3957",
+  "kind": "restapi",
+  "dataSourceType": "static"
+}
