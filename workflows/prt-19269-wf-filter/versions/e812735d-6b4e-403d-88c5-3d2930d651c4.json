@@ -1,0 +1,132 @@
+{
+  "id": "e812735d-6b4e-403d-88c5-3d2930d651c4",
+  "definition": {
+    "nodes": [
+      {
+        "id": "start",
+        "type": "input",
+        "data": {
+          "nodeType": "start",
+          "label": "Start trigger"
+        },
+        "position": {
+          "x": 100,
+          "y": 250
+        },
+        "sourcePosition": "right",
+        "deletable": false
+      },
+      {
+        "id": "js",
+        "type": "query",
+        "data": {
+          "idOnDefinition": "be71ad84-3e34-45ad-b031-044c00c4f02e",
+          "kind": "runjs",
+          "options": {}
+        },
+        "position": {
+          "x": 320,
+          "y": 250
+        },
+        "sourcePosition": "right",
+        "targetPosition": "left"
+      },
+      {
+        "id": "response1",
+        "type": "output",
+        "data": {
+          "nodeType": "response",
+          "label": "Response",
+          "code": "return { input: startTrigger.params }",
+          "statusCode": {
+            "fxActive": false,
+            "value": "200"
+          },
+          "nodeName": "response1"
+        },
+        "position": {
+          "x": 560,
+          "y": 250
+        },
+        "sourcePosition": "right",
+        "targetPosition": "left"
+      }
+    ],
+    "edges": [
+      {
+        "id": "start-out-js",
+        "source": "start",
+        "target": "js",
+        "sourceHandle": null,
+        "type": "custom"
+      },
+      {
+        "id": "js-success-response1",
+        "source": "js",
+        "target": "response1",
+        "sourceHandle": "success",
+        "type": "custom"
+      }
+    ],
+    "queries": [
+      {
+        "idOnDefinition": "be71ad84-3e34-45ad-b031-044c00c4f02e",
+        "id": "be71ad84-3e34-45ad-b031-044c00c4f02e"
+      }
+    ],
+    "webhookParams": [
+      {
+        "key": "requestId",
+        "dataType": "string"
+      },
+      {
+        "key": "supplierId",
+        "dataType": "string"
+      },
+      {
+        "key": "source",
+        "dataType": "string"
+      },
+      {
+        "key": "meta",
+        "dataType": "object"
+      },
+      {
+        "key": "customer",
+        "dataType": "object"
+      }
+    ],
+    "defaultParams": "{\n  \"requestId\": \"U-1\",\n  \"supplierId\": \"SUP-1\",\n  \"source\": \"ui\",\n  \"meta\": {\n    \"envelopeId\": \"ENV-U1\",\n    \"region\": \"west\"\n  },\n  \"customer\": {\n    \"id\": \"C-201\",\n    \"address\": {\n      \"city\": \"Mumbai\"\n    }\n  }\n}",
+    "dependencies": {
+      "javascript": {
+        "dependencies": {}
+      }
+    },
+    "setupScript": {
+      "javascript": ""
+    }
+  },
+  "globalSettings": {
+    "appInMaintenance": false,
+    "canvasMaxWidth": 100,
+    "canvasMaxWidthType": "%",
+    "canvasMaxHeight": 2400,
+    "canvasBackgroundColor": "var(--cc-appBackground-surface)",
+    "backgroundFxQuery": "",
+    "appMode": "light"
+  },
+  "pageSettings": null,
+  "showViewerNavigation": true,
+  "homePageId": "8a6b0819-a438-42ec-af7e-5f0b1efb3832",
+  "versionType": "version",
+  "appId": "df4566e0-9506-4404-b739-049c92196cd0",
+  "promotedFrom": null,
+  "status": "DRAFT",
+  "description": null,
+  "publishedAt": null,
+  "releasedAt": null,
+  "isStub": false,
+  "sourceTag": null,
+  "workflowEnabled": true,
+  "isSynced": false
+}

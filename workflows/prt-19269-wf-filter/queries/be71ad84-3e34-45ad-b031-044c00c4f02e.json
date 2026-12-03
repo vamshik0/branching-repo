@@ -1,0 +1,12 @@
+{
+  "id": "be71ad84-3e34-45ad-b031-044c00c4f02e",
+  "name": "js1",
+  "options": {
+    "code": "return startTrigger.params;",
+    "parameters": []
+  },
+  "dataSourceId": "3efd7e65-2782-4223-adda-e2bfc63787b0",
+  "appVersionId": "e812735d-6b4e-403d-88c5-3d2930d651c4",
+  "kind": "runjs",
+  "dataSourceType": "static"
+}
