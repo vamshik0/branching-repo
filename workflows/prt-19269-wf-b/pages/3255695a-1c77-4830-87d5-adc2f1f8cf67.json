@@ -1,0 +1,21 @@
+{
+  "id": "3255695a-1c77-4830-87d5-adc2f1f8cf67",
+  "name": "Home",
+  "handle": "home",
+  "index": 1,
+  "disabled": false,
+  "hidden": false,
+  "icon": null,
+  "autoComputeLayout": true,
+  "appVersionId": "f798b888-f78f-425c-8f13-5a43d66b4002",
+  "pageGroupIndex": 1,
+  "pageGroupId": null,
+  "isPageGroup": false,
+  "url": null,
+  "openIn": "new_tab",
+  "type": "default",
+  "pageHeader": null,
+  "pageFooter": null,
+  "appId": "f798b888-f78f-425c-8f13-5a43d66b4002",
+  "targetCorelationId": null
+}

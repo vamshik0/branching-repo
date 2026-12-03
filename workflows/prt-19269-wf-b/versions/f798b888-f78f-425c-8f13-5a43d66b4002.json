@@ -1,0 +1,166 @@
+{
+  "id": "f798b888-f78f-425c-8f13-5a43d66b4002",
+  "definition": {
+    "nodes": [
+      {
+        "id": "start",
+        "type": "input",
+        "data": {
+          "nodeType": "start",
+          "label": "Start trigger"
+        },
+        "position": {
+          "x": 100,
+          "y": 250
+        },
+        "sourcePosition": "right",
+        "deletable": false,
+        "width": 206,
+        "height": 104
+      },
+      {
+        "id": "js",
+        "type": "query",
+        "data": {
+          "idOnDefinition": "5635be29-b5c9-400a-9ccc-b11dfb56fd68",
+          "kind": "runjs",
+          "options": {}
+        },
+        "position": {
+          "x": 300,
+          "y": 250
+        },
+        "sourcePosition": "right",
+        "targetPosition": "left",
+        "width": 206,
+        "height": 40
+      },
+      {
+        "id": "rest",
+        "type": "query",
+        "data": {
+          "idOnDefinition": "8e41cc87-4d25-42a0-a921-86a9b10541b6",
+          "kind": "restapi",
+          "options": {}
+        },
+        "position": {
+          "x": 500,
+          "y": 250
+        },
+        "sourcePosition": "right",
+        "targetPosition": "left",
+        "width": 206,
+        "height": 40
+      },
+      {
+        "id": "response1",
+        "type": "output",
+        "data": {
+          "nodeType": "response",
+          "label": "Response",
+          "code": "return { waited: rest1.data, input: startTrigger.params }",
+          "statusCode": {
+            "fxActive": false,
+            "value": "200"
+          },
+          "nodeName": "response1"
+        },
+        "position": {
+          "x": 700,
+          "y": 250
+        },
+        "sourcePosition": "right",
+        "targetPosition": "left",
+        "width": 206,
+        "height": 40
+      }
+    ],
+    "edges": [
+      {
+        "id": "start-out-js",
+        "source": "start",
+        "target": "js",
+        "sourceHandle": null,
+        "type": "custom"
+      },
+      {
+        "id": "js-success-rest",
+        "source": "js",
+        "target": "rest",
+        "sourceHandle": "success",
+        "type": "custom"
+      },
+      {
+        "id": "rest-success-response1",
+        "source": "rest",
+        "target": "response1",
+        "sourceHandle": "success",
+        "type": "custom"
+      }
+    ],
+    "queries": [
+      {
+        "idOnDefinition": "5635be29-b5c9-400a-9ccc-b11dfb56fd68",
+        "id": "4e1ea97b-f725-41cf-9cd9-c3de4d30062b"
+      },
+      {
+        "idOnDefinition": "8e41cc87-4d25-42a0-a921-86a9b10541b6",
+        "id": "b1039152-feb9-47bb-b808-38a4f51c0007"
+      }
+    ],
+    "webhookParams": [
+      {
+        "key": "requestId",
+        "dataType": "string"
+      },
+      {
+        "key": "supplierId",
+        "dataType": "string"
+      },
+      {
+        "key": "amount",
+        "dataType": "number"
+      },
+      {
+        "key": "urgent",
+        "dataType": "boolean"
+      }
+    ],
+    "defaultParams": "{\"requestId\":\"REQ-0\",\"supplierId\":\"SUP-0\",\"amount\":0,\"urgent\":false,\"ms\":500}",
+    "dependencies": {
+      "javascript": {
+        "dependencies": {}
+      },
+      "python": {
+        "dependencies": ""
+      }
+    },
+    "setupScript": {
+      "javascript": "",
+      "python": "# pandas\n# import pandas as pd\n# numpy\n# import numpy as np\n# requests\n# import requests\n"
+    }
+  },
+  "globalSettings": {
+    "appInMaintenance": false,
+    "canvasMaxWidth": 100,
+    "canvasMaxWidthType": "%",
+    "canvasMaxHeight": 2400,
+    "canvasBackgroundColor": "var(--cc-appBackground-surface)",
+    "backgroundFxQuery": "",
+    "appMode": "light"
+  },
+  "pageSettings": null,
+  "showViewerNavigation": true,
+  "homePageId": "3255695a-1c77-4830-87d5-adc2f1f8cf67",
+  "versionType": "version",
+  "appId": "f798b888-f78f-425c-8f13-5a43d66b4002",
+  "promotedFrom": null,
+  "status": "DRAFT",
+  "description": null,
+  "publishedAt": null,
+  "releasedAt": null,
+  "isStub": false,
+  "sourceTag": null,
+  "workflowEnabled": true,
+  "isSynced": false
+}

@@ -1,0 +1,30 @@
+{
+  "id": "b1039152-feb9-47bb-b808-38a4f51c0007",
+  "name": "rest1",
+  "options": {
+    "method": "get",
+    "url": "http://127.0.0.1:9911/?ms={{js1.data}}",
+    "url_params": [
+      [
+        "",
+        ""
+      ]
+    ],
+    "headers": [
+      [
+        "",
+        ""
+      ]
+    ],
+    "body": [
+      [
+        "",
+        ""
+      ]
+    ]
+  },
+  "dataSourceId": "ae97660a-f86a-4307-93b1-2286f1e0ab96",
+  "appVersionId": "f798b888-f78f-425c-8f13-5a43d66b4002",
+  "kind": "restapi",
+  "dataSourceType": "static"
+}
