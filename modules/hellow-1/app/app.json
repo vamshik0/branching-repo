@@ -1,0 +1,13 @@
+{
+  "id": "ec91abc4-3f54-406c-9b90-e66d2006bf26",
+  "type": "module",
+  "slug": "9c1fc874-d10d-4cf9-9cfa-fcc8a097e976",
+  "isPublic": false,
+  "isMaintenanceOn": false,
+  "__loaded": true,
+  "aiGenerationMetadata": null,
+  "appBuilderMode": "visual",
+  "buildMode": "visual",
+  "icon": "archive",
+  "tooljetVersion": "4.0.7-ee-lts"
+}
